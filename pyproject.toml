@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-query-param-guard"
+version = "0.1.0"
+description = "Zero-dependency Python SQL lexer and Python AST static query-parameterization auditor catching SQL injection patterns and dynamic string interpolation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "ta-amps" }]
+keywords = ["sql", "sqli", "ast", "static-analysis", "lexer", "parameterization", "security-audit"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Topic :: Security",
+]
+
+[project.scripts]
+sql-query-param-guard = "sql_query_param_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sql_query_param_guard*"]
